@@ -1,4 +1,4 @@
-# Understanding Type Aliases vs Interfaces in TypeScript
+# Type Aliases vs Interfaces in TypeScript
 
 ## Introduction
 TypeScript offers two primary mechanisms to define custom data shapes: Type Aliases (`type`) and Interfaces (`interface`). While both constructs often appear interchangeable when modeling objects, distinct architectural differences influence when to choose one over the other. Understanding these characteristics is essential for writing clean, scalable code.

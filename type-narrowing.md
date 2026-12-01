@@ -1,4 +1,4 @@
-# Mastering Type Narrowing in TypeScript
+# Type Narrowing in TypeScript
 
 ## Introduction
 In TypeScript, variables often belong to union types representing diverse data formats. Calling type-specific methods directly on a union triggers compiler errors. Type narrowing solves this issue. It is the control-flow process where TypeScript refines a broad type into a specific subtype during runtime.
